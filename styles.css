@@ -59,5 +59,26 @@ font-family: "Open Sans", sans-serif;
     
 }
 
+.header3{
+    font-family: "Instrument Serif", serif;
+    font-weight: 400;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #1B365D; 
+}
+.subheader4{
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+
+  word-spacing: 5%;
+    color: #1B365D; 
+}
+.description4{
+     font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #1B365D; 
+  text-align: justify;
+}
 
 
