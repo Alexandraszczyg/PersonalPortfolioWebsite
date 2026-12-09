@@ -1,0 +1,19 @@
+.feature-icon {
+    width: 4rem;
+    height: 4rem;
+    border-radius: .75rem;}
+    
+.main-title,.main-title-2{
+    color:rgb(24, 24, 211) !important;
+
+}
+.main-title-3{
+color:rgb(74, 158, 231) !important;
+}
+p {  color: rgb(30, 31, 32) !important; }
+
+
+.button-book{
+
+ -background-color:rgb(24, 24, 211) !important;
+}
