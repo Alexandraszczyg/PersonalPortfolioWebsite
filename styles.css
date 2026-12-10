@@ -109,3 +109,9 @@ font-family: "Open Sans", sans-serif;
       transform-origin: center;
     }
   }
+  .skillcard{
+    background-color:#A0E0EF;
+    padding:5%;
+    border-radius: 5%;
+    min-height: 100%;
+  }
