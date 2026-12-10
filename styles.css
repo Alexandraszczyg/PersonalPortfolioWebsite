@@ -85,3 +85,27 @@ font-family: "Open Sans", sans-serif;
 .poscontainer{
   background-color:#60C1E5; 
 }
+.iframe-wrapper {
+    width: 450px;
+    height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .iframe-wrapper iframe {
+    width: 450px;
+    height: 450px;
+    border: 0;
+    flex-shrink: 0;
+  }
+  /* Scale down slightly on smaller screens so it never overflows */
+  @media (max-width: 576px) {
+    .iframe-wrapper {
+      width: 300px;
+      height: 300px;
+    }
+    .iframe-wrapper iframe {
+      transform: scale(0.666); /* 300 / 450 */
+      transform-origin: center;
+    }
+  }
