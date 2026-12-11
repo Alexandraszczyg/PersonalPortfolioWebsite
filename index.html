@@ -560,7 +560,33 @@
     
     <!-- Contact Me -->
      <section id="contact">
-      
+      <div class="container px-4 py-5 ">
+        <h3 class="display-5 fw-bold text-center pb-2 border-bottom align-center header3">Contact Me</h3> 
+        <div class="d-flex justify-content-center align-items-center flex-wrap gap-4 mt-3">
+          <div>
+          <span id="email">example@email.com</span>
+            <button id="copyButton" class="btn btn-outline-primary btn-sm"
+        onclick="copyEmail()">
+       <i class="bi bi-copy"></i> Copy email
+          </button>
+          </div>
+            <div>
+       
+        <a href="https://github.com/Alexandraszczyg" target="_blank"
+           class="btn btn-outline-primary btn-sm">
+          Github
+        </a>
+      </div>
+
+      <div>
+        
+        <a href="https://www.linkedin.com/in/aleksandras1997/" target="_blank"
+           class="btn btn-outline-primary btn-sm">
+          LinkedIn profile
+        </a>
+      </div>
+        </div>
+      </div>
        </section>
        <!-- Footer -->
         <section id="footer">
@@ -584,5 +610,13 @@
       integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
       crossorigin="anonymous"
     ></script>
+    <script>
+function copyEmail() {
+    navigator.clipboard.writeText("example@email.com");
+
+    const button = document.querySelector("#copyButton");
+    button.innerText = "Copied!";
+}
+</script>
   </body>
 </html>
