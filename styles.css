@@ -32,7 +32,7 @@
 .titlename{
 font-family: "Open Sans", sans-serif;
 font-weight: 400;
-color:  whitesmoke;
+color:  #f5f5f5;
 }
 
 .name{
@@ -82,6 +82,13 @@ font-family: "Open Sans", sans-serif;
   color: #1B365D; 
   text-align: justify;
 }
+.description5{
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+  color: #1B365D; 
+  text-align: justify;
+}
 
 .poscontainer{
   background-color:#60C1E5; 
@@ -116,3 +123,15 @@ font-family: "Open Sans", sans-serif;
     border-radius: 5%;
     min-height: 100%;
   }
+  .stacklist{
+  font-family: "Open Sans", sans-serif;
+  color: #1B365D; 
+  text-align: justify;
+  }
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(1);
+    width: 3rem;
+    height: 3rem;
+    background-size: 100% 100%;
+}
